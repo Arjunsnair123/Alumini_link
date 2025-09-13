@@ -54,3 +54,4 @@ npm run genkit:dev
 ```
 
 Once both servers are running, you can open your browser and navigate to `http://localhost:9002` to see the application in action.
+# Alumini_link
